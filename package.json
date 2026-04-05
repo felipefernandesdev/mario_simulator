@@ -1,0 +1,15 @@
+{
+  "name": "mario_simulator",
+  "version": "1.0.0",
+  "description": "Projeto que simula o jogo do Mario usando JavaScript. O objetivo é criar um ambiente onde o personagem Mario possa se mover, pular e interagir com obstáculos e inimigos, proporcionando uma experiência de jogo divertida e envolvente.  ",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "keywords": [],
+  "author": "Felipe Fernandes",
+  "license": "MIT",
+  "type": "commonjs"
+}
